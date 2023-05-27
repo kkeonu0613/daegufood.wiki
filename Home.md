@@ -28,7 +28,7 @@ Welcome to the daegufood wiki!
 ## 기술 스택
 
 - HTML, CSS, JavaScript
-- Google Maps API
+- Naver Maps API
 
 ## 프로젝트 구조
 
