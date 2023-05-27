@@ -28,7 +28,8 @@ Welcome to the daegufood wiki!
 ## 기술 스택
 
 - HTML, CSS, JavaScript
-- Naver Maps API
+- Naver Maps API : 지도 기능을 구현하기 위한 오픈 api
+- https://github.com/tula3and/rainbow-meal.git : 활용한 메뉴 정렬 오픈소스
 
 ## 프로젝트 구조
 
